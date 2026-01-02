@@ -1,0 +1,19 @@
+.battiblocks-hero {
+	background: #f7f7f7;
+	padding: 64px 24px;
+}
+
+.battiblocks-hero__inner {
+	margin: 0 auto;
+	max-width: 960px;
+}
+
+.battiblocks-hero h2 {
+	font-size: clamp(32px, 4vw, 52px);
+	margin: 0 0 12px;
+}
+
+.battiblocks-hero p {
+	font-size: clamp(16px, 2vw, 22px);
+	margin: 0;
+}

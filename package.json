@@ -1,0 +1,22 @@
+{
+  "name": "battiblocks",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Custom Gutenberg blocks for WordPress.",
+  "scripts": {
+    "build": "wp-scripts build",
+    "start": "wp-scripts start",
+    "lint": "wp-scripts lint-js",
+    "format": "wp-scripts format"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^27.1.0"
+  },
+  "dependencies": {
+    "@wordpress/block-editor": "^12.7.0",
+    "@wordpress/blocks": "^12.7.0",
+    "@wordpress/components": "^25.8.0",
+    "@wordpress/element": "^4.8.0",
+    "@wordpress/i18n": "^5.8.0"
+  }
+}
